@@ -271,6 +271,14 @@ function App() {
       <header className="header">
         <h1>EXIF 信息查看器</h1>
         <p className="subtitle">在线查看照片元数据</p>
+        <a 
+          href="https://github.com/ben-ben2018/exif_web" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="github-link"
+        >
+          GitHub
+        </a>
       </header>
 
       <main className="main">
